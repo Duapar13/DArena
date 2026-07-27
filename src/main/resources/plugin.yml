@@ -1,0 +1,21 @@
+name: DArena
+version: '${project.version}'
+main: com.duapar.darena.DArena
+api-version: '26.1'
+author: Duapar
+description: Arènes PvP structurées (kit, région définie via DWorldEdit, combat en free-for-all sans vraie mort) - comble volontairement le vide laissé par DDuel, qui n'a jamais d'arène.
+depend: [DAPI]
+softdepend: [DWorldEdit]
+
+permissions:
+  darena.use:
+    description: Autorise à rejoindre et quitter une arène.
+    default: true
+  darena.admin:
+    description: Autorise à créer, configurer et supprimer des arènes.
+    default: op
+
+commands:
+  arena:
+    description: Rejoint une arène PvP, ou la gère (admin).
+    usage: /arena join <nom>|leave|list|create <nom>|setkit <nom>|setspawn <nom>|delete <nom>
